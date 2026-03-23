@@ -1,10 +1,23 @@
 # Git-Explained Wiki
 
-Deze wiki is opgezet als leerpad met focus op core Git-commando's en workflow.
+Deze wiki is opgezet als leerpad met focus op core Git-commando's en workflow. 
 
 ## Snelle Start
 
 Als je nog geen repo klaar hebt: zet 1 oefenrepo op (bijv. Python) en preload een paar simpele bestanden.
+
+## Verplichte Werkwijze Voor Opdrachten
+
+- Fork deze repository eerst naar je eigen GitHub-account.
+- Gebruik die fork voor alle opdrachten in dit leerpad.
+- Werk vanuit je eigen branches en open PR's vanuit je fork.
+
+## AI-gebruik (sterk afgeraden)
+
+- Gebruik van AI voor het uitwerken van opdrachten wordt sterk afgeraden.
+- Als AI het werk voor je doet, leer je de Git-workflow nauwelijks zelf beheersen.
+- Laat je alles door AI maken, dan mis je het leerdoel van deze cursus en kun je beter eerst zelf oefenen.
+
 
 ## Dependencies
 
