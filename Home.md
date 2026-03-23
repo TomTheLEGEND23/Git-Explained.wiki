@@ -29,16 +29,33 @@ Aanpak:
 
 ## Leerpad
 
+### Aanbevolen Startvolgorde (praktisch)
+Start met de workflow die je in echte projecten het vaakst gebruikt:
+1. Commits maken (klein, duidelijk, frequent).
+2. Branches gebruiken voor features/fixes.
+3. Remotes instellen en push/pull begrijpen.
+4. Mergen (inclusief simpele conflict-resolutie).
+5. Pull Requests openen en laten reviewen.
+
+Zet hier doorheen steeds de basiscontroles:
+- `git status` om te zien wat staged/unstaged/untracked is.
+- `git log` om geschiedenis en context te bewaken.
+
+Aanpak per onderdeel:
+- Eerst 1 korte oefening.
+- Daarna 3-5 controlevragen.
+- Dan pas door naar het volgende onderwerp.
+
 ## 1) [Basic (must-have)](01-Basic)
 
 Onderwerpen:
-- Wat is Git? Hoe een repo werkt. Alternatieven.
-- SSH keys / authenticatie: HTTPS vs SSH, PAT tokens.
-- Repo opzetten en clonen met simpele code.
-- `git log` en `git diff`.
+- Commits maken en duidelijke commit messages.
+- `git status`, `git log` en `git diff` als basiscontrole.
 - Branches aanmaken/switchen/beheren.
-- Fouten herstellen met `revert`, `reset`, `restore`.
-- Git in VS Code.
+- Remotes (`origin`) instellen, pushen en pullen.
+- Basis merge flow en simpele conflict-resolutie.
+- Eerste Pull Request van branch naar `main`.
+- Korte theorie: hoe repo/staging/working tree samenwerkt.
 
 ## 2) [Advanced (team workflow)](02-Advanced)
 

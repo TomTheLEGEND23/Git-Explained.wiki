@@ -2,6 +2,27 @@
 
 Deze pagina is de kern. Als je alleen dit beheerst, kun je al in bijna elk team meedraaien.
 
+## Praktische Leerroute (aanrader)
+Volg voor snelle progressie deze volgorde:
+1. Commits
+2. Branches
+3. Remotes
+4. Merge
+5. Pull Requests
+
+Gebruik continu:
+- `git status` voor je actuele werkstatus.
+- `git log --oneline --graph --decorate` voor context en historie.
+
+Per stap: doe 1 oefening en beantwoord daarna een paar korte controlevragen.
+
+### Mini-controlevragen per stap
+1. Commits: is je commit klein en beschrijft de message precies wat er veranderde?
+2. Branches: werk je op de juiste branch voordat je begint?
+3. Remotes: push je naar de juiste remote en branch?
+4. Merge: snap je waarom een conflict ontstond en hoe je het oplost?
+5. Pull Request: staat in de PR duidelijk wat, waarom en hoe getest?
+
 ## 1) Wat is Git?
 Git is een distributed version control system.
 
