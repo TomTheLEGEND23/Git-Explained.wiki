@@ -6,6 +6,16 @@ Deze wiki is opgezet als leerpad met focus op core Git-commando's en workflow.
 
 Als je nog geen repo klaar hebt: zet 1 oefenrepo op (bijv. Python) en preload een paar simpele bestanden.
 
+## Dependencies
+
+Vereist:
+- Git for Windows: https://git-scm.com/install/windows
+
+Sterk aanbevolen (VS Code extensies):
+- GitHub Actions: https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-github-actions
+- GitHub Pull Requests and Issues: https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github
+- Git Graph: https://marketplace.visualstudio.com/items?itemName=mhutchie.git-graph
+
 Aanpak:
 1. Maak repo aan op GitHub.
 2. Clone lokaal.
