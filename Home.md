@@ -14,8 +14,7 @@ Aanpak:
 
 ## Leerpad
 
-## 1) Basic (must-have)
-- [01-Basic](01-Basic)
+## 1) [Basic (must-have)](01-Basic)
 
 Onderwerpen:
 - Wat is Git? Hoe een repo werkt. Alternatieven.
@@ -26,8 +25,7 @@ Onderwerpen:
 - Fouten herstellen met `revert`, `reset`, `restore`.
 - Git in VS Code.
 
-## 2) Advanced (team workflow)
-- [02-Advanced](02-Advanced)
+## 2) [Advanced (team workflow)](02-Advanced)
 
 Onderwerpen:
 - Rebase vs merge.
@@ -37,8 +35,7 @@ Onderwerpen:
 - GitHub Issues en Project Board.
 - GitHub Actions (CI/CD) basis.
 
-## 3) Extra / Verdieping (optioneel)
-- [03-Extra](03-Extra)
+## 3) [Extra / Verdieping (optioneel)](03-Extra)
 
 Onderwerpen:
 - Tags en Releases (nice-to-have).
@@ -47,10 +44,13 @@ Onderwerpen:
 - Git in CLion en andere IDE's.
 - Video samenvatting.
 
-## 4) Common Problems
-- [04-Common-Problems](04-Common-Problems)
+## 4) [Common Problems](04-Common-Problems)
 
 Snelle oplossingen voor veelvoorkomende fouten zoals auth issues, push rejects, conflicts en verkeerde branch.
+
+## 5) [Antwoordenblad Opdrachten](05-Answer-Sheet)
+
+Modelantwoorden voor alle opdrachten uit Basic en Advanced.
 
 ## Focusadvies
 Jouw prioriteit is goed gekozen: eerst core commandos + workflow.
