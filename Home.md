@@ -9,7 +9,12 @@ Als je nog geen repo klaar hebt: zet 1 oefenrepo op (bijv. Python) en preload ee
 ## Dependencies
 
 Vereist:
-- Git for Windows: https://git-scm.com/install/windows
+- Git X64 for Windows: https://git-scm.com/install/windows
+
+Installatie-instelling (belangrijk):
+- Bij "Choosing the default editor used by Git": kies "Use Visual Studio Code as Git's default editor".
+- Alle andere installer-opties: laat op de default waarde staan.
+
 
 Sterk aanbevolen (VS Code extensies):
 - GitHub Actions: https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-github-actions
